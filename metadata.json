@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio Showcase",
+  "description": "Personal web portfolio showcasing selected projects, skills, languages, and contact information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
